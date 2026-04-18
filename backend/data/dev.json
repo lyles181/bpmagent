@@ -1,0 +1,266 @@
+[
+  {
+    "id": "email_body-33",
+    "source_type": "email_body",
+    "source_name": "邮件正文",
+    "difficulty": "explicit",
+    "content": "邮件正文：\n1. 王五负责埋点方案补齐，本周五前完成。\n2. 赵敏跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "王五负责埋点方案补齐，本周五前完成。",
+        "owner": "王五",
+        "due_at": "2026-04-26T18:00:00+08:00",
+        "priority": "medium",
+        "dependencies": [
+          "等待测试同学完成数据准备"
+        ]
+      },
+      {
+        "title": "赵敏跟进联调结果并同步飞书群。",
+        "owner": "赵敏",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [
+      "需等待测试同学完成数据准备。"
+    ],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "email_body-34",
+    "source_type": "email_body",
+    "source_name": "邮件正文",
+    "difficulty": "explicit",
+    "content": "邮件正文：\n1. 赵敏负责灰度发布预案，本周五前完成。\n2. 陈晨跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "赵敏负责灰度发布预案，本周五前完成。",
+        "owner": "赵敏",
+        "due_at": "2026-04-27T18:00:00+08:00",
+        "priority": "high",
+        "dependencies": []
+      },
+      {
+        "title": "陈晨跟进联调结果并同步飞书群。",
+        "owner": "陈晨",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "email_body-35",
+    "source_type": "email_body",
+    "source_name": "邮件正文",
+    "difficulty": "explicit",
+    "content": "邮件正文：\n1. 陈晨负责告警策略更新，本周五前完成。\n2. 周宁跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "陈晨负责告警策略更新，本周五前完成。",
+        "owner": "陈晨",
+        "due_at": "2026-04-28T18:00:00+08:00",
+        "priority": "medium",
+        "dependencies": []
+      },
+      {
+        "title": "周宁跟进联调结果并同步飞书群。",
+        "owner": "周宁",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "email_body-36",
+    "source_type": "email_body",
+    "source_name": "邮件正文",
+    "difficulty": "ambiguous",
+    "content": "邮件正文：\n1. 周宁负责成本分析周会，本周五前完成。\n2. 张三跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "周宁负责成本分析周会，本周五前完成。",
+        "owner": "周宁",
+        "due_at": "2026-04-29T18:00:00+08:00",
+        "priority": "medium",
+        "dependencies": []
+      },
+      {
+        "title": "张三跟进联调结果并同步飞书群。",
+        "owner": "张三",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "prd_summary-37",
+    "source_type": "prd_summary",
+    "source_name": "需求摘要",
+    "difficulty": "explicit",
+    "content": "需求摘要：\n1. 张三负责支付链路压测，本周五前完成。\n2. 李四跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "张三负责支付链路压测，本周五前完成。",
+        "owner": "张三",
+        "due_at": "2026-04-18T18:00:00+08:00",
+        "priority": "high",
+        "dependencies": [
+          "等待测试同学完成数据准备"
+        ]
+      },
+      {
+        "title": "李四跟进联调结果并同步飞书群。",
+        "owner": "李四",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [
+      "需等待测试同学完成数据准备。"
+    ],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "prd_summary-38",
+    "source_type": "prd_summary",
+    "source_name": "需求摘要",
+    "difficulty": "explicit",
+    "content": "需求摘要：\n1. 李四负责用户中心迁移，本周五前完成。\n2. 王五跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "李四负责用户中心迁移，本周五前完成。",
+        "owner": "李四",
+        "due_at": "2026-04-19T18:00:00+08:00",
+        "priority": "medium",
+        "dependencies": []
+      },
+      {
+        "title": "王五跟进联调结果并同步飞书群。",
+        "owner": "王五",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "prd_summary-39",
+    "source_type": "prd_summary",
+    "source_name": "需求摘要",
+    "difficulty": "explicit",
+    "content": "需求摘要：\n1. 王五负责风控规则回归，本周五前完成。\n2. 赵敏跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "王五负责风控规则回归，本周五前完成。",
+        "owner": "王五",
+        "due_at": "2026-04-20T18:00:00+08:00",
+        "priority": "medium",
+        "dependencies": []
+      },
+      {
+        "title": "赵敏跟进联调结果并同步飞书群。",
+        "owner": "赵敏",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  },
+  {
+    "id": "prd_summary-40",
+    "source_type": "prd_summary",
+    "source_name": "需求摘要",
+    "difficulty": "explicit",
+    "content": "需求摘要：\n1. 赵敏负责结算账单修复，本周五前完成。\n2. 陈晨跟进联调结果并同步飞书群。\n3. 如依赖测试环境，需等待测试同学完成数据准备。\n4. 决定下周一回看上线结果。",
+    "gold_tasks": [
+      {
+        "title": "赵敏负责结算账单修复，本周五前完成。",
+        "owner": "赵敏",
+        "due_at": "2026-04-21T18:00:00+08:00",
+        "priority": "high",
+        "dependencies": []
+      },
+      {
+        "title": "陈晨跟进联调结果并同步飞书群。",
+        "owner": "陈晨",
+        "due_at": null,
+        "priority": "medium",
+        "dependencies": []
+      }
+    ],
+    "gold_decisions": [
+      "决定下周一回看上线结果。"
+    ],
+    "gold_blockers": [],
+    "source_spans": [
+      "1. owner task",
+      "2. follow-up task",
+      "4. decision"
+    ]
+  }
+]

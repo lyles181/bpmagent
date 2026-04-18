@@ -1,0 +1,11 @@
+agentscope>=1.0.18
+fastapi>=0.136.0
+httpx>=0.28.0
+pydantic-settings>=2.8.0
+python-dateutil>=2.9.0
+python-multipart>=0.0.20
+sqlmodel>=0.0.38
+uvicorn[standard]>=0.34.0
+
+[dev]
+pytest>=8.4.0

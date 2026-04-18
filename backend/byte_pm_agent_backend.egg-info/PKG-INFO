@@ -1,0 +1,32 @@
+Metadata-Version: 2.4
+Name: byte-pm-agent-backend
+Version: 0.1.0
+Summary: Interview-friendly project manager agent backend
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: agentscope>=1.0.18
+Requires-Dist: fastapi>=0.136.0
+Requires-Dist: httpx>=0.28.0
+Requires-Dist: pydantic-settings>=2.8.0
+Requires-Dist: python-dateutil>=2.9.0
+Requires-Dist: python-multipart>=0.0.20
+Requires-Dist: sqlmodel>=0.0.38
+Requires-Dist: uvicorn[standard]>=0.34.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.4.0; extra == "dev"
+
+# Byte PM Agent Backend
+
+FastAPI + SQLModel + AgentScope backend for the interview-friendly project manager agent.
+
+## Quick start
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -e .[dev]
+Copy-Item .env.example .env
+uvicorn app.main:app --reload
+```
+
+Set `AGENT_MOCK_MODE=true` in `.env` if you want deterministic local runs without model keys.
